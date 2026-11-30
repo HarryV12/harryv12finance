@@ -1468,5 +1468,57 @@
  "now|health|2026-11-27": [
   "MarketWatch said investors fled to healthcare for safety and that insurance and hospital shares were then plunging (20 Nov); the headlines we have don't explain this week's rise.",
   "Merck +6.4%, UnitedHealth +6.3% and Abbott +4.0%; the basket is +0.3% over the month."
+ ],
+ "defense|2026-11-23": [
+  "The headlines we have are about Polish defense-firm listings (Bloomberg, 23 Nov), European defense stocks (Yahoo Finance, 24 and 27 Nov) and contract awards to Boeing, Northrop and RTX (Yahoo Finance, 27 Nov); none explains the move.",
+  "AeroVironment +15.5%, Huntington Ingalls +9.1%, Lockheed Martin +8.0% and Booz Allen +7.8%, against the S&P 500 +6.1%; the basket is −4.8% over the month, after the previous week's −8.4%."
+ ],
+ "today|all|2026-11-30": [
+  "Headlines from 29–30 Nov: Bloomberg said global stocks rose as the AI trade extended its comeback, and Barron's said futures rose after the Dow's rebound; none explains today's biggest movers.",
+  "Bloom Energy +18.0%, Cloudflare +11.7%, Seagate +10.6% and Palo Alto Networks +10.1%; the S&P 500 is −4.9% over the month."
+ ],
+ "now|all|2026-11-30": [
+  "Nvidia reinstated Jensen Huang as CEO (23 Nov) → AP reported US stocks surged and recovered half of the previous week's plunge; Reuters (30 Nov) said Wall Street ended up led by rebounding Alphabet and other AI stocks.",
+  "Bloom Energy +35.1%, ASX +26.7%, Moderna +25.0% and Seagate +23.3% (the news we have doesn't say why for most of them); the S&P 500 is −4.9% over the month."
+ ],
+ "today|ai|2026-11-30": [
+  "Reuters (30 Nov): Wall Street ended up, led by rebounding Alphabet and other AI stocks; Micron +6.7%, Broadcom +3.8%, KLA +3.6% and TSMC +3.4%.",
+  "Barron's and MarketWatch (30 Nov) noted ChatGPT turning four; the basket is −21.3% over the month, against the S&P 500 +0.5% today."
+ ],
+ "now|ai|2026-11-30": [
+  "Nvidia reinstated Jensen Huang as CEO (23 Nov) → Nvidia +31% that day and chip stocks jumped (Yahoo Finance, AP); over the week Nvidia +21.5%, Marvell +18.5%, Palantir +17.4% and Micron +16.1%.",
+  "The basket is still −21.3% over the month; the S&P 500 rose 6.1% over the same week."
+ ],
+ "today|defense|2026-11-30": [
+  "The headlines we have are comparison and stock-pick articles (Axon vs. Kratos, BigBear.ai vs. Palantir, Boeing's defense business); none explains today's moves.",
+  "AeroVironment +4.7% and Lockheed Martin +0.8%; Booz Allen −1.7% and Leidos −0.8%; the basket is −4.8% over the month."
+ ],
+ "now|defense|2026-11-30": [
+  "The headlines we have are stock-pick and contract articles (Yahoo Finance, 24–28 Nov: BA, NOC and RTX won billion-dollar deals); none explains this week's moves.",
+  "AeroVironment +15.5%, Huntington Ingalls +9.1%, Lockheed Martin +8.0% and Booz Allen +7.8%; the S&P 500 rose 6.1% over the same week."
+ ],
+ "today|banks|2026-11-30": [
+  "Headlines from 28–29 Nov: federal regulators shut United Fidelity Bank, a $6 billion Indiana lender and the biggest US bank failure since 2024, with First Citizens assuming most deposits (Yahoo Finance); none explains today's moves.",
+  "Goldman Sachs +2.2% and Citigroup +1.3%; regional-bank ETF KRE −1.3% and PNC −1.2%; the basket is −4.8% over the month."
+ ],
+ "now|banks|2026-11-30": [
+  "Bank stocks recovered from the previous Friday's tumble (Seeking Alpha, 23 Nov); Citigroup +5.9%, Goldman Sachs +5.0%, U.S. Bancorp +4.7% and Schwab +4.1% this week.",
+  "United Fidelity Bank was seized on 28 Nov (FDIC; First Citizens assumed most deposits); the basket is −4.8% over the month."
+ ],
+ "today|oil|2026-11-30": [
+  "The headlines we have are stock lists and price pages (Yahoo Finance, Morningstar, 28 Nov); none explains today's moves.",
+  "Marathon Petroleum +3.3%, EOG +1.9%, Occidental +1.8% and Phillips 66 +1.6%; the basket is −9.5% over the month."
+ ],
+ "now|oil|2026-11-30": [
+  "Headlines (Yahoo Finance, 22–23 Nov) mentioned Strait of Hormuz disruptions, a post-election oil drop touted by Trump and lower oil prices; none explains this week's moves.",
+  "Schlumberger +7.7%, Halliburton +6.3% and Phillips 66 +2.8%; the basket is −9.5% over the month."
+ ],
+ "today|health|2026-11-30": [
+  "The headlines we have are stock-pick lists (Yahoo Finance, 29–30 Nov) and a Seeking Alpha list of healthcare stocks with the biggest monthly gains; none explains today's moves.",
+  "Abbott −1.7% and Johnson & Johnson −1.7%; UnitedHealth +1.1% and Thermo Fisher +0.7%; the basket is −2.2% over the month."
+ ],
+ "now|health|2026-11-30": [
+  "The headlines we have are stock-pick lists and earnings-season roundups (Yahoo Finance, Seeking Alpha, 22–29 Nov); none explains this week's moves.",
+  "Merck +6.2%, UnitedHealth +4.5%, Pfizer +4.3% and Eli Lilly +3.5%; the S&P 500 rose 6.1% over the same week."
  ]
 }

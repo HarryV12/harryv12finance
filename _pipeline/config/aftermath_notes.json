@@ -773,5 +773,33 @@
    }
   ],
   "why": "With no reported bad news, the slide cannot be tied to one event; it looks like a gradual decline after a high, with the shares falling more than its sector but less than a weak wider market."
+ },
+ "DLR": {
+  "cause": "No single reported cause; fell with the market in the November AI selloff",
+  "clear": false,
+  "summary": "Digital Realty, a data-centre landlord, peaked at $198.79 on 14 August 2026 and then drifted lower. Its biggest one-day drop came on 20 November, when the whole market sold off; the news we have names no company-specific bad news.",
+  "events": [
+   {
+    "date": "2026-08-14",
+    "kind": "peak",
+    "text": "Shares at their high ($198.79)"
+   },
+   {
+    "date": "2026-08-25",
+    "kind": "good",
+    "text": "Wins a 50MW low-carbon data-centre project in Singapore (Yahoo Finance)"
+   },
+   {
+    "date": "2026-09-04",
+    "kind": "good",
+    "text": "New Switzerland data-centre announced (Yahoo Finance)"
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "bad",
+    "text": "Shares fall about 6.6% in a day (174.02 to 162.46) as the S&P 500 falls 3.6% in the AI selloff; no company-specific news"
+   }
+  ],
+  "why": "Digital Realty rents out data centres, so its shares tend to trade with AI-spending sentiment. When investors sold AI-linked stocks hard in the selloff of 16–20 November, a company seen as a way to own the AI build-out fell with them, even though its own news (new projects in Singapore and Switzerland) was good."
  }
 }
