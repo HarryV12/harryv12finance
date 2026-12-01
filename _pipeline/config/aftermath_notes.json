@@ -801,5 +801,89 @@
    }
   ],
   "why": "Digital Realty rents out data centres, so its shares tend to trade with AI-spending sentiment. When investors sold AI-linked stocks hard in the selloff of 16–20 November, a company seen as a way to own the AI build-out fell with them, even though its own news (new projects in Singapore and Switzerland) was good."
+ },
+ "KEY": {
+  "cause": "No single reported cause: shares slid from their July high after a good quarter",
+  "clear": false,
+  "summary": "KeyCorp peaked at $23.76 on 16 July 2026 and has fallen about 16% since, against about −1% for the S&P 500 and about −4% for regional banks. The headlines we have are mostly positive (two earnings beats and a raised revenue outlook) and none names a cause for the fall.",
+  "events": [
+   {
+    "date": "2026-07-16",
+    "kind": "peak",
+    "text": "Shares close at $23.76, their high before the fall"
+   },
+   {
+    "date": "2026-07-21",
+    "kind": "good",
+    "text": "Second-quarter earnings beat forecasts as net interest income and fees grow (Yahoo Finance)"
+   },
+   {
+    "date": "2026-09-16",
+    "kind": "neutral",
+    "text": "Raises its prime lending rate to 7.00%; the same day Yahoo Finance reports KeyCorp, Fifth Third, Citizens and PNC shares falling, without a clear reason"
+   },
+   {
+    "date": "2026-10-20",
+    "kind": "good",
+    "text": "Third-quarter earnings beat and revenue guidance raised to the upper end of its range (Seeking Alpha)"
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "bad",
+    "text": "Yahoo Finance notes the shares are down 2.6% since the last earnings report"
+   }
+  ],
+  "why": "Regional banks like KeyCorp are valued on how much profit they can keep from lending and on how safe their loans look, so their shares tend to move together with the group. When investors mark down regional banks as a whole, a bank can fall even after a quarter that beats forecasts."
+ },
+ "CFG": {
+  "cause": "No single reported cause: fell with regional banks after an August high",
+  "clear": false,
+  "summary": "Citizens Financial peaked at $74.14 on 14 August 2026 and has fallen about 17% since, a little more than regional banks (about −4%) and the S&P 500 (about −5%). The headlines we have are mostly neutral or positive (earnings reviews, fair-value pieces) and none names a company-specific cause.",
+  "events": [
+   {
+    "date": "2026-08-14",
+    "kind": "peak",
+    "text": "Shares close at $74.14, their high before the fall"
+   },
+   {
+    "date": "2026-08-25",
+    "kind": "neutral",
+    "text": "Yahoo Finance says the shares pulled back but still look below fair value"
+   },
+   {
+    "date": "2026-09-01",
+    "kind": "neutral",
+    "text": "Announces it will redeem all of its Series G preferred shares"
+   },
+   {
+    "date": "2026-09-16",
+    "kind": "bad",
+    "text": "Yahoo Finance reports shares of KeyCorp, Fifth Third, Citizens, PNC and others falling without a clear reason, and lists regional banks to watch if Fed rates stay higher for longer"
+   }
+  ],
+  "why": "Citizens is a regional bank, so its shares tend to move with the regional-bank group, which is sensitive to interest rates and to investors' view of loan quality. A sector-wide sell-off can pull the shares down even when the bank's own news is neutral."
+ },
+ "ROST": {
+  "cause": "No single reported cause: fell after August results that beat forecasts",
+  "clear": false,
+  "summary": "Ross Stores peaked at $254.74 on 7 August 2026 and has fallen about 16% since, while the S&P 500 is down about 4% and apparel retailers as a group are up about 2%. On 20 August it reported better-than-expected second-quarter sales and earnings and raised its annual profit forecast, and none of the headlines we have names a cause for the fall.",
+  "events": [
+   {
+    "date": "2026-08-07",
+    "kind": "peak",
+    "text": "Shares close at $254.74, their high before the fall"
+   },
+   {
+    "date": "2026-08-12",
+    "kind": "neutral",
+    "text": "MarketWatch: the stock outperforms competitors despite a loss on the day"
+   },
+   {
+    "date": "2026-08-20",
+    "kind": "good",
+    "text": "Reports second-quarter sales and earnings above estimates and raises its annual profit forecast on demand for discounted apparel (Reuters)"
+   }
+  ],
+  "why": "A retailer's share price reflects what investors expect it to earn in future, not only its last quarter. Shares can fall after good results if investors were already expecting them, or if they see weaker spending ahead; the headlines we have do not say which applies here."
  }
 }

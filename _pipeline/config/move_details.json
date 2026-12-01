@@ -1520,5 +1520,53 @@
  "now|health|2026-11-30": [
   "The headlines we have are stock-pick lists and earnings-season roundups (Yahoo Finance, Seeking Alpha, 22–29 Nov); none explains this week's moves.",
   "Merck +6.2%, UnitedHealth +4.5%, Pfizer +4.3% and Eli Lilly +3.5%; the S&P 500 rose 6.1% over the same week."
+ ],
+ "today|all|2026-12-01": [
+  "Headlines from 29–30 Nov: Bloomberg said global stocks rose as the AI trade extended its comeback, and Yahoo Finance said the S&P 500 and Nasdaq posted their worst November since 2008 before the rebound; none explains today's biggest movers.",
+  "Bloom Energy +18.1%, Quanta Services +9.4%, Corning +8.9% and AMD +8.4%; the S&P 500 is −2.2% over the month."
+ ],
+ "now|all|2026-12-01": [
+  "The headlines we have are dated 23 Nov, before the week began (NYT, AP, CNBC: stocks surged after Jensen Huang returned as Nvidia's CEO); none explains this week's moves.",
+  "Bloom Energy +35.1%, Sanofi +15.9%, AppLovin +14.4% and Cloudflare +14.3% (the news we have doesn't say why); the S&P 500 is −2.2% over the month."
+ ],
+ "today|ai|2026-12-01": [
+  "Yahoo Finance (30 Nov): Wall Street goes Cyber Monday shopping for chip stocks, just not Nvidia; memory-chip stocks Micron, SK Hynix and Sandisk extended gains ahead of Huang's hearings.",
+  "AMD +8.4%, Super Micro +7.8%, Palantir +7.2% and Marvell +6.0%; the basket is still −11.4% over the month."
+ ],
+ "now|ai|2026-12-01": [
+  "The headlines we have are dated 23 Nov, before the week began (Reuters, AP: Wall Street soared after Huang's return to Nvidia); none explains this week's moves, including Nvidia's fall.",
+  "Palantir +13.3%, Broadcom +9.0% and Marvell +6.2%; Nvidia −5.1%; the basket is still −11.4% over the month."
+ ],
+ "today|defense|2026-12-01": [
+  "The headlines we have are stock-pick and watch-list articles (Investor's Business Daily, Yahoo Finance, 29–30 Nov) and Seeking Alpha (30 Nov) noting a defense rally with uneven BofA price targets; none explains today's moves.",
+  "AeroVironment +2.7% and General Dynamics +1.4%; Lockheed Martin −1.9% and Leidos −0.8%; the basket is −4.5% over the month."
+ ],
+ "now|defense|2026-12-01": [
+  "Yahoo Finance (24 Nov) said an analyst upgrade helped Lockheed Martin stock pop higher; the other headlines are stock-pick comparisons, and none explains the week's other moves.",
+  "AeroVironment +13.5%, Huntington Ingalls +6.1%, General Dynamics +5.9% and Booz Allen +5.7%; the basket is still −4.5% over the month."
+ ],
+ "today|banks|2026-12-01": [
+  "Headlines from 30 Nov: First Citizens stock jumped after taking assets from the largest bank failure since 2024, and Yahoo Finance said United Fidelity's collapse put a regional bank's commercial real-estate loans in focus; none explains today's moves.",
+  "Goldman Sachs +2.2%, Citigroup +1.7% and Morgan Stanley +1.6%; U.S. Bancorp −0.9%; the basket is −2.4% over the month."
+ ],
+ "now|banks|2026-12-01": [
+  "The headlines we have are stock-pick and rate-outlook articles (Yahoo Finance, 23–26 Nov) and Bloomberg (26 Nov) on Japanese bank shares; none explains this week's moves.",
+  "Citigroup +4.2%, Goldman Sachs +3.1%, JPMorgan +2.4% and Wells Fargo +1.9%; the basket is still −2.4% over the month."
+ ],
+ "today|oil|2026-12-01": [
+  "Reuters (30 Nov) reported US strategic petroleum reserve stocks at their lowest since 1982, and Yahoo Finance said Iraq was pushing for a higher OPEC production quota; neither headline ties to today's moves.",
+  "Marathon Petroleum +2.2%, Phillips 66 +2.0% and Halliburton +1.6%; the basket is −10.1% over the month."
+ ],
+ "now|oil|2026-12-01": [
+  "The headlines we have are stock lists and commentary (Yahoo Finance, Barron's, Investor's Business Daily, 23–27 Nov); none explains this week's moves.",
+  "Halliburton +7.8%, Schlumberger +7.4%, Marathon Petroleum +6.2% and Occidental +6.0%; the basket is −10.1% over the month."
+ ],
+ "today|health|2026-12-01": [
+  "The headlines we have are stock-pick lists (Yahoo Finance, 29–30 Nov) and a Seeking Alpha list of healthcare stocks with the biggest monthly gains; none explains today's moves.",
+  "AbbVie −2.2%, Johnson & Johnson −1.9% and Thermo Fisher −1.6%; the healthcare ETF XLV −1.4%; the basket is −4.4% over the month."
+ ],
+ "now|health|2026-12-01": [
+  "The headlines we have are stock lists and post-earnings rankings (Yahoo Finance, Seeking Alpha, 23–25 Nov), plus Seeking Alpha (24 Nov) on MapLight Therapeutics soaring 22%; none explains the moves in these large companies.",
+  "UnitedHealth +4.3%, Merck +4.2% and Pfizer +3.2%; Thermo Fisher −1.6%; the basket is still −4.4% over the month."
  ]
 }
