@@ -428,5 +428,17 @@
  "today|oil|2026-12-01": "Oil stocks rose 1.2% against +0.8% for the S&P 500, led by Marathon Petroleum (+2.2%), Phillips 66 (+2.0%), Halliburton (+1.6%) and the energy ETF XLE (+1.4%); the news we have doesn't name a single cause.",
  "now|oil|2026-12-01": "Oil stocks rose 5.7% over the week against +2.3% for the S&P 500, led by Halliburton (+7.8%), Schlumberger (+7.4%), Marathon Petroleum (+6.2%) and Occidental (+6.0%), though the basket is still down 10.1% over the month.",
  "today|health|2026-12-01": "Healthcare fell 1.4% against +0.8% for the S&P 500, with AbbVie (−2.2%), Johnson & Johnson (−1.9%) and Thermo Fisher (−1.6%) lower; the news we have doesn't name a single cause.",
- "now|health|2026-12-01": "Healthcare rose 1.2% over the week against +2.3% for the S&P 500, led by UnitedHealth (+4.3%), Merck (+4.2%) and Pfizer (+3.2%), while Thermo Fisher fell 1.6%."
+ "now|health|2026-12-01": "Healthcare rose 1.2% over the week against +2.3% for the S&P 500, led by UnitedHealth (+4.3%), Merck (+4.2%) and Pfizer (+3.2%), while Thermo Fisher fell 1.6%.",
+ "today|all|2026-12-02": "Stocks were flat (S&P 500 −0.0%), with argenx (+16.1%), Moderna (+5.9%) and Humana (+5.3%) higher and Astera Labs (−8.3%) lower; the news we have doesn't name a single cause.",
+ "now|all|2026-12-02": "The S&P 500 rose 2.8% over the week, led by Bloom Energy (+44.4%), Dell (+21.0%), Lumentum (+20.6%) and Seagate (+19.7%), though it is still down 1.8% over the month.",
+ "today|ai|2026-12-02": "AI and chip stocks fell 1.8% against −0.0% for the S&P 500, led lower by Applied Materials (−4.2%), Lam Research (−3.9%), KLA (−3.7%) and Nvidia (−3.2%); the news we have doesn't name a single cause.",
+ "now|ai|2026-12-02": "AI and chip stocks rose 8.0% over the week against +2.8% for the S&P 500, led by Marvell (+17.0%), Micron (+14.3%), Palantir (+14.1%) and Super Micro (+13.1%).",
+ "today|defense|2026-12-02": "Defense stocks rose 1.1% against −0.0% for the S&P 500, led by Northrop Grumman (+1.9%), RTX (+1.8%), Leidos (+1.7%) and Huntington Ingalls (+1.3%); the news we have doesn't name a single cause.",
+ "now|defense|2026-12-02": "Defense stocks rose 5.4% over the week against +2.8% for the S&P 500, led by AeroVironment (+16.0%), General Dynamics (+5.7%), Huntington Ingalls (+5.2%) and Booz Allen (+4.3%).",
+ "today|banks|2026-12-02": "Banks were flat (−0.1%) against −0.0% for the S&P 500, with PNC (+0.6%) and U.S. Bancorp (+0.5%) higher and Schwab (−1.2%) and the regional-bank ETF KRE (−0.6%) lower; the news we have doesn't name a single cause.",
+ "now|banks|2026-12-02": "Banks rose 1.4% over the week against +2.8% for the S&P 500, led by Goldman Sachs (+5.1%), Citigroup (+4.7%), Morgan Stanley (+3.6%) and JPMorgan (+2.5%).",
+ "today|oil|2026-12-02": "Oil stocks rose 0.3% against −0.0% for the S&P 500, with Chevron (+1.0%), the energy ETF XLE (+0.8%) and Phillips 66 (+0.8%) higher and Halliburton (−2.1%) lower; the news we have doesn't name a single cause.",
+ "now|oil|2026-12-02": "Oil stocks rose 5.0% over the week against +2.8% for the S&P 500, led by Phillips 66 (+6.7%), Marathon Petroleum (+6.6%), Schlumberger (+6.2%) and the energy ETF XLE (+5.2%), though the basket is still down 6.3% over the month.",
+ "today|health|2026-12-02": "Healthcare rose 1.7% against −0.0% for the S&P 500, led by Thermo Fisher (+3.8%), Eli Lilly (+2.6%), UnitedHealth (+2.5%) and the healthcare ETF XLV (+1.7%); the news we have doesn't name a single cause.",
+ "now|health|2026-12-02": "Healthcare was flat (−0.0%) over the week against +2.8% for the S&P 500, with UnitedHealth (+5.1%) and Thermo Fisher (+1.0%) higher and AbbVie (−4.7%) and Johnson & Johnson (−3.2%) lower."
 }
