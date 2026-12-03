@@ -885,5 +885,38 @@
    }
   ],
   "why": "A retailer's share price reflects what investors expect it to earn in future, not only its last quarter. Shares can fall after good results if investors were already expecting them, or if they see weaker spending ahead; the headlines we have do not say which applies here."
+ },
+ "PNC": {
+  "cause": "No single reported cause: fell with regional banks after an August high",
+  "clear": false,
+  "summary": "PNC peaked at $254.63 on 14 August 2026 and has fallen about 16% since, against about −5% for the S&P 500 and about −4% for its industry. The headlines we have are mostly neutral or positive (a 52-week high, valuation pieces) and none names a company-specific cause.",
+  "events": [
+   {
+    "date": "2026-08-14",
+    "kind": "peak",
+    "text": "Shares close at $254.63, their high before the fall"
+   },
+   {
+    "date": "2026-08-18",
+    "kind": "good",
+    "text": "Yahoo Finance reports the stock hit a 52-week high"
+   },
+   {
+    "date": "2026-08-20",
+    "kind": "neutral",
+    "text": "Yahoo Finance says momentum has cooled and asks whether the shares are still a bargain"
+   },
+   {
+    "date": "2026-09-07",
+    "kind": "neutral",
+    "text": "Yahoo Finance asks whether PNC is underperforming the financials sector"
+   },
+   {
+    "date": "2026-09-16",
+    "kind": "bad",
+    "text": "MarketWatch says the stock underperformed competitors; Yahoo Finance reports PNC and other regional banks falling without a clear reason"
+   }
+  ],
+  "why": "PNC is a large regional bank, so its shares tend to move with the regional-bank group, which is sensitive to interest rates and to investors' view of loan quality. When investors mark the group down, a bank can fall even when its own news is neutral."
  }
 }

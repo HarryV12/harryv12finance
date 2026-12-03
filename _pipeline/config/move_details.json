@@ -1616,5 +1616,57 @@
  "now|health|2026-12-02": [
   "The headlines we have are stock lists and post-earnings rankings (Yahoo Finance, Seeking Alpha, 25–29 Nov); none explains this week's moves.",
   "UnitedHealth +5.1% and Thermo Fisher +1.0%; AbbVie −4.7% and Johnson & Johnson −3.2%; the basket is still −2.3% over the month."
+ ],
+ "today|all|2026-12-03": [
+  "Bloomberg (3 Dec): 'Cyber Stocks Soar as Encryption Fears Sink Crypto, Bank Shares' → PANW +14.2%, CrowdStrike +13.5% and Cloudflare +13.3%; MSTR −15.5%. The other headlines we have (Yahoo Finance, Bloomberg, Nasdaq, 1–2 Dec) cover chipmakers pausing their run and tech sliding while the Dow rose; none explains these moves.",
+  "The S&P 500 is +0.1% on the day and −2.0% over the month."
+ ],
+ "now|all|2026-12-03": [
+  "Headlines (Bloomberg, Barron's, 26–27 Nov) said stocks and Nasdaq futures climbed as the AI trade rebounded, and the Financial Times (26 Nov) said a hawkish Fed was poised to raise rates despite the turmoil; none names the biggest movers' causes.",
+  "Bloom Energy +48.6%, SanDisk +37.4%, Cloudflare +31.9% and CrowdStrike +29.8% (the news we have doesn't say why); the S&P 500 is −2.0% over the month."
+ ],
+ "today|ai|2026-12-03": [
+  "The headlines we have are dated 1 Dec (Reuters: AI stocks rebound as yields rise; Bloomberg: Marvell raised its revenue outlook as chip stocks extended a three-day rally; Yahoo Finance on Jensen Huang before Congress); none explains today's gains.",
+  "AMD +7.1%, Lam Research +5.9%, Micron +5.8% and KLA +5.0%; the basket is still −7.7% over the month."
+ ],
+ "now|ai|2026-12-03": [
+  "Headlines said AI shares rallied in premarket trading (Forbes, 27 Nov), memory stocks rallied as investors returned to beaten-down AI names (Yahoo Finance, 27 Nov), and Marvell raised its revenue outlook as chip stocks extended a rally (Bloomberg, 1 Dec) → Micron +26.6%, Marvell +23.3%, AMD +20.8% and KLA +15.0%.",
+  "The basket is up 13.2% against +3.1% for the S&P 500 but still −7.7% over the month."
+ ],
+ "ai|2026-11-27": [
+  "Forbes (27 Nov) said US stock futures surged as Nvidia, Anthropic and other AI shares rallied in premarket trading; Yahoo Finance (27 Nov) said memory stocks such as SanDisk, Micron and Western Digital rallied as investors returned to beaten-down AI names, and a Black Friday chip rally left Nvidia behind → Micron +26.6%, Marvell +23.3%, AMD +20.8% and KLA +15.0%.",
+  "Later headlines (3 Dec) report C3.ai plunging after pulling revenue guidance and Morgan Stanley turning bullish on 2027 AI enterprise spending; the group is +13.2% against +3.1% for the S&P 500."
+ ],
+ "today|defense|2026-12-03": [
+  "The headlines we have are stock comparisons and watch-lists (Yahoo Finance, Investor's Business Daily, 1–3 Dec), plus Safran's interest in Theon and European shares at a two-week high on a defence boost (2 Dec); none explains today's moves.",
+  "Booz Allen +11.3%, Leidos +6.7%, AeroVironment +4.8% and Northrop Grumman +3.5%; the basket is +1.0% over the month."
+ ],
+ "now|defense|2026-12-03": [
+  "Yahoo Finance (27 Nov) said Boeing, Northrop and RTX secured billion-dollar deals that week, and Seeking Alpha (30 Nov) noted a defense rally with uneven BofA price targets; neither names the cause of the week's biggest moves.",
+  "AeroVironment +18.9%, Booz Allen +11.6%, Leidos +7.8% and Northrop Grumman +5.8%; the basket is +1.0% over the month."
+ ],
+ "today|banks|2026-12-03": [
+  "Bloomberg (3 Dec): 'Cyber Stocks Soar as Encryption Fears Sink Crypto, Bank Shares' → U.S. Bancorp −2.7%, PNC −2.4%, KRE −2.1% and Bank of America −2.1%. The other headlines (Yahoo Finance, Business Insider, 1–2 Dec) are stock-pick and stress-test pieces; none explains the fall.",
+  "The basket is −4.8% over the month."
+ ],
+ "now|banks|2026-12-03": [
+  "Several headlines (Yahoo Finance, 28–29 Nov) say investors were watching bank stocks after United Fidelity's failure and seizure, and others cover rate outlooks (26–27 Nov); none ties to the week's moves.",
+  "Goldman Sachs +5.8%, Citigroup +3.8% and Morgan Stanley +3.7%; KRE −4.0%; the basket is still −4.8% over the month."
+ ],
+ "today|oil|2026-12-03": [
+  "The headlines we have are dividend and stock-pick pieces and Bloom Energy stories (Yahoo Finance, Barron's, CNBC, 1 Dec); none explains today's drop.",
+  "EOG −2.4%, ConocoPhillips −2.3%, Halliburton −2.1% and Occidental −1.9%; the basket is −6.6% over the month."
+ ],
+ "now|oil|2026-12-03": [
+  "Headlines (Yahoo Finance, Reuters, 27 Nov) mention Brent nearing $100 and oil gains amid Gulf supply disruption fears, but none explains the refiners' biggest gains.",
+  "Marathon Petroleum +8.5%, Phillips 66 +6.4%, XLE +3.2% and ExxonMobil +2.1%; the basket is still −6.6% over the month."
+ ],
+ "today|health|2026-12-03": [
+  "The headlines we have are stock lists, short-interest rankings and an Investor's Business Daily piece on Obamacare (1–3 Dec); none explains today's moves.",
+  "Abbott −3.7%, Eli Lilly −1.4%, Johnson & Johnson −1.2% and Thermo Fisher −1.1%; the basket is −2.7% over the month."
+ ],
+ "now|health|2026-12-03": [
+  "The headlines we have are stock lists and watch-lists (Yahoo Finance, Seeking Alpha, 26–30 Nov); none explains this week's moves.",
+  "UnitedHealth +4.9%; Abbott −5.5%, Johnson & Johnson −3.5% and AbbVie −3.0%; the basket is still −2.7% over the month."
  ]
 }
