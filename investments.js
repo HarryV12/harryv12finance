@@ -2,10 +2,26 @@
    Written from official announcements and news reports (sources on each). Share counts and prices are as announced;
    today's values and moves are worked out on the page from the daily closes. "status" says whether a deal is final. */
 window.CTC_INVEST = {
-  updated: "2026-11-27",
+  updated: "2026-12-04",
   // Holdings behind the headline: a news story, the listed companies it could move, and who in government holds them.
   // Holdings and returns are worked out on the page from the filings; only the story itself is written here.
   stories: [
+    {
+      id: "nvidia-china-hearing", date: "2026-12-03",
+      title: "Nvidia's CEO faces a Senate hearing over chips reaching China",
+      news: "Nvidia CEO Jensen Huang testified for about three hours before the Senate Banking Committee on 3 December about Nvidia chips reaching China. He acknowledged at least one instance of Nvidia chips found in China and said he believes computers are being smuggled with Nvidia chips. Chairman Tim Scott called the prospect of selling advanced chips to China a \"colossal\" mistake, and Elizabeth Warren said the hearing was \"the first step\" of an inquiry. Commerce Department rules tightening Chinese remote access to advanced Nvidia compute took effect on 19 November.",
+      angle: "Tighter oversight and export rules could change how many Nvidia chips reach Chinese customers. Nvidia fell nearly 8% on 4 December; CNBC links that day's fall to a Semafor report that it expects to delay its 10-Q filing.",
+      tickers: ["NVDA"],
+      committees: [
+        { tk: "NVDA", m: "B001319", role: "Banking, Housing, and Urban Affairs Committee", why: "Sits on the committee that held the hearing on chips reaching China", short: "held the hearing" },
+        { tk: "NVDA", m: "K000389", role: "Select Committee on the CCP", why: "Its remit is US competition with China, which includes chip access", short: "China select panel" }
+      ],
+      sources: [
+        { name: "CNBC, 3 Dec 2026: Six takeaways from Nvidia CEO Jensen Huang's Senate testimony", url: "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html" },
+        { name: "CNBC, 3 Dec 2026: How the U.S. crackdown on China is reshaping the market for Nvidia's chips", url: "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html" },
+        { name: "CNBC, 4 Dec 2026: Stock market today, live updates", url: "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html" }
+      ]
+    },
     {
       id: "gov-stakes-oversight", date: "2026-11-11",
       title: "Democrats could scrutinise the government's company stakes",
