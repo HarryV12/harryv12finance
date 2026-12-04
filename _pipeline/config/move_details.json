@@ -1668,5 +1668,62 @@
  "now|health|2026-12-03": [
   "The headlines we have are stock lists and watch-lists (Yahoo Finance, Seeking Alpha, 26–30 Nov); none explains this week's moves.",
   "UnitedHealth +4.9%; Abbott −5.5%, Johnson & Johnson −3.5% and AbbVie −3.0%; the basket is still −2.7% over the month."
+ ],
+ "drop|2026-12-04": [
+  "Headlines tied the fall to a report of an OpenAI revenue slowdown (Bloomberg, Yahoo Finance, 4 Dec) and to a delay in an Nvidia filing (Reuters, 4 Dec) → AI and chip stocks fell 6.5% as a group: Arm −10.2%, Oracle −9.4%, AMD −8.0%, Broadcom −7.8%.",
+  "Weak payrolls data and a bitcoin selloff were also in the headlines (Bloomberg, 4 Dec) → MicroStrategy −9.2%.",
+  "S&P 500 −1.5%, Nasdaq 100 −2.6%, Dow −0.8%; technology −1.5% was the weakest sector."
+ ],
+ "defense|2026-06-15": [
+  "Headlines (Barron's 15 Jun, Yahoo Finance 17 Jun) discussed an Iran peace deal and what it meant for defense stocks, and defense was already described as in a bear market; CNBC (24 Jun) reported that defense stocks plummeted on reports Germany was scrapping warships, with Rheinmetall down 18%, and (25 Jun) that Europe's defense stocks were sliding again.",
+  "Booz Allen −22.9%, AeroVironment −19.9%, Leidos −17.8% and Northrop Grumman −9.3%, against the S&P 500 −0.8%."
+ ],
+ "today|all|2026-12-04": [
+  "Arm −10.2%, Oracle −9.4% and MicroStrategy −9.2% fell hardest; Fortinet +8.3% went the other way (headlines (4 Dec) cite an OpenAI revenue report and weak payrolls data).",
+  "Healthcare rose 1.5% and defense 0.5% while AI and chip stocks fell 6.5%."
+ ],
+ "now|all|2026-12-04": [
+  "S&P 500 −0.0% over the week and −5.0% over the month; headlines (29 Nov) pointed to jobs data and the rate outlook as the next tests.",
+  "Biggest movers: Bloom Energy +32.2%, Cloudflare +29.4%, Fortinet +27.8% and Palo Alto +27.2% (the news we have doesn't say why)."
+ ],
+ "today|ai|2026-12-04": [
+  "Arm −10.2%, Oracle −9.4%, AMD −8.0% and Broadcom −7.8%; headlines (4 Dec) cite a report of slowing OpenAI revenue and a global AI selloff, after chip stocks had rebounded during Nvidia CEO Jensen Huang's Senate testimony (3 Dec).",
+  "The basket is −10.5% over the month, against the S&P 500 −1.5% today."
+ ],
+ "now|ai|2026-12-04": [
+  "Micron +12.4% and Marvell +8.1% rose; Oracle −9.0% and Nvidia −7.6% fell, including Friday's selloff on an OpenAI revenue report (4 Dec).",
+  "Headlines that week included a Forbes piece on a $3 trillion risk in AI stocks (29 Nov) and Reuters on Wall Street ending up led by rebounding Alphabet and other AI stocks (30 Nov); the basket is −10.5% over the month."
+ ],
+ "today|defense|2026-12-04": [
+  "The headlines we have are stock lists and European defense items (Yahoo Finance, Investor's Business Daily, 2–3 Dec); none explains today's moves.",
+  "Booz Allen +4.5%, Lockheed Martin +1.4% and Huntington Ingalls +1.3%; AeroVironment −4.2%; the basket is +5.4% over the month."
+ ],
+ "now|defense|2026-12-04": [
+  "A Seeking Alpha headline (30 Nov) said aerospace and defense stocks rallied but BofA targets show uneven upside; none of the headlines we have names a single cause.",
+  "Booz Allen +15.4%, AeroVironment +8.6%, Leidos +6.8% and Northrop Grumman +5.0%; the basket is +5.4% over the month."
+ ],
+ "today|banks|2026-12-04": [
+  "The headlines we have are stock-pick pieces, bank earnings and 2027 forecasts (Yahoo Finance, Reuters, Business Insider, 2–3 Dec), plus Bloomberg (3 Dec) on encryption fears sinking crypto and bank shares; none explains today's drop.",
+  "Goldman Sachs −2.7%, Morgan Stanley −2.2%, Bank of America −1.5% and JPMorgan −0.9%; the basket is −8.5% over the month."
+ ],
+ "now|banks|2026-12-04": [
+  "The headlines we have are bank stock comparisons and watch-lists (Yahoo Finance, Reuters, Seeking Alpha, 30 Nov–1 Dec); none explains the week's fall.",
+  "KRE −5.1%, Bank of America −4.6%, PNC −4.4% and Schwab −4.4%; the basket is −8.5% over the month."
+ ],
+ "today|oil|2026-12-04": [
+  "The headlines we have include a WSJ piece on US crude stockpiles building for a fourth week (2 Dec) and stock-comparison pieces; none explains today's moves.",
+  "Schlumberger −1.5%, Occidental −0.8%, ExxonMobil +0.6% and Halliburton +0.3%; the basket is −2.2% over the month."
+ ],
+ "now|oil|2026-12-04": [
+  "Headlines mention lower oil prices easing fuel costs and cheaper refining margins (Yahoo Finance, 29–30 Nov), OPEC+ leaving 2027 open, and US strategic petroleum reserve stocks at their lowest since 1982 (Reuters, 30 Nov); none names a cause for the refiners' gains.",
+  "Marathon Petroleum +4.6%, Phillips 66 +4.0%, XLE +2.0%; Schlumberger −1.8%; the basket is −2.2% over the month."
+ ],
+ "today|health|2026-12-04": [
+  "The headlines we have are short-interest rankings, stock lists and an Investor's Business Daily piece on Obamacare (2–3 Dec); none explains today's moves.",
+  "Eli Lilly +2.4%, Pfizer +1.9%, Abbott +1.7% and Thermo Fisher +1.6%; the basket is −4.0% over the month."
+ ],
+ "now|health|2026-12-04": [
+  "The headlines we have are stock lists and watch-lists (Yahoo Finance, Seeking Alpha, 29–30 Nov); none explains this week's moves.",
+  "Thermo Fisher +3.4%, UnitedHealth +3.1%; Abbott −3.9% and Johnson & Johnson −2.6%; the basket is −4.0% over the month."
  ]
 }
