@@ -1725,5 +1725,53 @@
  "now|health|2026-12-04": [
   "The headlines we have are stock lists and watch-lists (Yahoo Finance, Seeking Alpha, 29–30 Nov); none explains this week's moves.",
   "Thermo Fisher +3.4%, UnitedHealth +3.1%; Abbott −3.9% and Johnson & Johnson −2.6%; the basket is −4.0% over the month."
+ ],
+ "today|all|2026-12-07": [
+  "A Nasdaq headline (7 Dec) says the Nasdaq slid as Nvidia's troubles deepened and Tesla plunged 10% on SpaceX merger fallout → Tesla −10.4%.",
+  "SanDisk −11.4%, Tesla −10.4%, Bloom Energy −9.4% and Vertiv −8.8% fell hardest; the S&P 500 is −1.6% over the month."
+ ],
+ "now|all|2026-12-07": [
+  "The headlines we have are about the start of 23-hour trading, market outlooks and the AI rebound (Yahoo Finance, Forbes, Fortune, Bloomberg, 30 Nov); none explains the week's moves.",
+  "argenx +19.8%, Fortinet +16.6%; MicroStrategy −18.2% and Astera Labs −14.9%; S&P 500 −1.6% over the week and the month."
+ ],
+ "today|ai|2026-12-07": [
+  "A Nasdaq headline (7 Dec) cites Nvidia's deepening troubles; Yahoo Finance headlines (5–6 Dec) mention chip stocks plunging as the SOX fell 6.4% and AI stocks crashing.",
+  "Micron −6.7%, Super Micro −5.9%, Nvidia −5.7% and AMD −5.0%; the basket is −1.7% over the month."
+ ],
+ "now|ai|2026-12-07": [
+  "Headlines at the start of the week described an AI rebound (Reuters, 30 Nov) and a warning of an uncomfortable reality for AI stocks (Yahoo Finance, 30 Nov); later headlines mention an AI selloff (Yahoo Finance, Nasdaq, 5–6 Dec).",
+  "Oracle −14.2%, Nvidia −14.1%, Arm −10.2% and TSMC −6.7%; the basket is −1.7% over the month."
+ ],
+ "today|defense|2026-12-07": [
+  "The headlines we have are about a $1.5 trillion defense budget push, drone stocks and eased limits on Chinese critical minerals for contractors (Yahoo Finance, 5–6 Dec); none explains today's moves.",
+  "AeroVironment −4.3%, Huntington Ingalls −2.7% and L3Harris −2.2%; Booz Allen +3.1%; the basket is +6.5% over the month."
+ ],
+ "now|defense|2026-12-07": [
+  "Headlines are stock lists and a Seeking Alpha piece on uneven BofA targets after a defense rally (30 Nov–2 Dec); none names a single cause.",
+  "Booz Allen +21.1%, Leidos +5.4%, Northrop Grumman +3.0% and General Dynamics +2.6%; the basket is +6.5% over the month."
+ ],
+ "today|banks|2026-12-07": [
+  "The headlines we have are about higher bond yields testing global banks (Yahoo Finance, 5 Dec), the largest US bank failure in two years (Nasdaq, 5 Dec) and stock picks; none explains today's moves.",
+  "Goldman Sachs −2.2%, KRE −1.6% and Morgan Stanley −1.5%; Schwab +1.5%; the basket is −5.9% over the month."
+ ],
+ "now|banks|2026-12-07": [
+  "The headlines we have are bank stock lists, First Citizens acquiring a failed Indiana bank's assets (Yahoo Finance, 30 Nov) and November-rout watch-lists (1 Dec); none explains the week's fall.",
+  "KRE −5.3%, U.S. Bancorp −4.3%, PNC −4.2% and Bank of America −3.7%; the basket is −5.9% over the month."
+ ],
+ "today|oil|2026-12-07": [
+  "The headlines we have are stock lists and a Morningstar piece on house and oil prices in 2027 (5 Dec); none explains today's moves.",
+  "Schlumberger −2.2%, Marathon Petroleum −1.6%, Halliburton −1.2% and ConocoPhillips −1.0%; the basket is −0.3% over the month."
+ ],
+ "now|oil|2026-12-07": [
+  "Headlines mention OPEC+ leaving 2027 open and US strategic petroleum reserve stocks at their lowest since 1982 (Yahoo Finance, Reuters, 30 Nov); none names a cause for the week's moves.",
+  "Schlumberger −3.6%, Halliburton −3.1% and ConocoPhillips −1.8%; Phillips 66 +1.7%; the basket is −0.3% over the month."
+ ],
+ "today|health|2026-12-07": [
+  "The headlines we have are stock lists and watch-lists (Yahoo Finance, Seeking Alpha, 5–6 Dec); none explains today's moves.",
+  "Abbott +2.6% and Thermo Fisher +0.5%; Merck −1.0% and UnitedHealth −1.0%; the basket is −1.2% over the month."
+ ],
+ "now|health|2026-12-07": [
+  "The headlines we have are stock lists and short-interest rankings (Yahoo Finance, Seeking Alpha, 30 Nov–2 Dec); none explains the week's moves.",
+  "Thermo Fisher +3.1%, Eli Lilly +2.5% and Pfizer +1.2%; Johnson & Johnson −1.1%; the basket is −1.2% over the month."
  ]
 }
