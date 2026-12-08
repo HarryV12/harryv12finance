@@ -1773,5 +1773,53 @@
  "now|health|2026-12-07": [
   "The headlines we have are stock lists and short-interest rankings (Yahoo Finance, Seeking Alpha, 30 Nov–2 Dec); none explains the week's moves.",
   "Thermo Fisher +3.1%, Eli Lilly +2.5% and Pfizer +1.2%; Johnson & Johnson −1.1%; the basket is −1.2% over the month."
+ ],
+ "today|all|2026-12-08": [
+  "The headlines we have are about the start of 23-hour trading (MarketWatch, CNBC, Barron's, WSJ, 6 Dec) and the previous day's Nasdaq slide (Yahoo Finance, 7 Dec); none explains today's moves.",
+  "AppLovin +11.4%, Fortinet +9.6% and Comcast +8.6%; the S&P 500 is −1.5% over the month."
+ ],
+ "now|all|2026-12-08": [
+  "The headlines we have are about the rebound after November's rout, the AI trade and the 9 Dec outlook (Yahoo Finance, Bloomberg, 1 Dec); none explains the week's moves.",
+  "Fortinet +26.8% and argenx +20.2%; MicroStrategy −24.6% and Astera Labs −19.9%; S&P 500 −2.0% over the week and −1.5% over the month."
+ ],
+ "today|ai|2026-12-08": [
+  "Yahoo Finance headlines (7 Dec) say AI worries pulled stocks down ahead of a Fed meeting and that Wall Street dropped as AI growth worries mounted; JPMorgan said the AI supercycle remains intact despite the sell-off (7 Dec); none explains today's small moves.",
+  "Palantir +3.9% and Oracle +2.5%; Super Micro −3.2% and AMD −2.3%; the basket is −6.6% over the month."
+ ],
+ "now|ai|2026-12-08": [
+  "Headlines at the start of the week described an AI rebound with rising yields (Reuters, 1 Dec) and warning signs for AI stocks (Deutsche Bank, Yahoo Finance, 1 Dec); later headlines mention AI worries pulling stocks down (Yahoo Finance, 7 Dec).",
+  "Nvidia −17.0%, Arm −14.5%, Super Micro −12.8% and Oracle −11.0%; the basket is −6.6% over the month."
+ ],
+ "today|defense|2026-12-08": [
+  "The headlines we have include an Investor's Business Daily watch-list, a Bloomberg piece on investors exiting defense stock funds and European defense shares gaining (Seeking Alpha) (8 Dec); none explains today's US moves.",
+  "AeroVironment +5.1%, Booz Allen +3.3% and Leidos +3.3%; the basket is +7.9% over the month."
+ ],
+ "now|defense|2026-12-08": [
+  "Headlines mention Nvidia national-security questions (Yahoo Finance, 2 Dec), European defense consolidation and a two-week high for European shares on a defense boost (Yahoo Finance, 2 Dec); none names a single cause for the week's moves.",
+  "Booz Allen +25.4%, Leidos +9.7%, Lockheed Martin +4.0% and Northrop Grumman +3.4%; the basket is +7.9% over the month."
+ ],
+ "today|banks|2026-12-08": [
+  "The headlines we have are stock lists and picks about higher-for-longer rates (Yahoo Finance, 6–7 Dec); none explains today's moves.",
+  "Schwab +3.3%; Citigroup −1.7% and JPMorgan −1.0%; the basket is −5.4% over the month."
+ ],
+ "now|banks|2026-12-08": [
+  "The headlines we have are bank stock lists, November-rout watch-lists (Yahoo Finance, 1 Dec) and a Morgan Stanley and big-bank stress-test piece (Yahoo Finance, 2 Dec); none explains the week's fall.",
+  "Citigroup −4.8%, KRE −4.7%, Goldman Sachs −4.5% and PNC −3.9%; the basket is −5.4% over the month."
+ ],
+ "today|oil|2026-12-08": [
+  "The headlines we have are stock lists and commentary (Yahoo Finance, Forbes, Nasdaq, 6–7 Dec); none explains today's moves.",
+  "Schlumberger +1.6% and Halliburton +0.8%; Marathon Petroleum −2.2% and Phillips 66 −1.2%; the basket is −0.4% over the month."
+ ],
+ "now|oil|2026-12-08": [
+  "The headlines we have are about an oil rally in Australian trading (Yahoo Finance, 1 Dec), Nigeria's Dangote refinery listing (CNBC Africa, 1 Dec) and Bloom Energy's SpaceX-related surge (MarketWatch, 1 Dec); none explains the week's moves.",
+  "Marathon Petroleum −4.7%, Halliburton −3.8%, Occidental −2.6% and Schlumberger −2.4%; the basket is −0.4% over the month."
+ ],
+ "today|health|2026-12-08": [
+  "A Reuters headline (7 Dec) says healthcare stocks proved an antidote to tech tremors; other headlines are stock lists (Yahoo Finance, 6–7 Dec); none explains today's moves.",
+  "Abbott +1.2%, UnitedHealth +0.8% and Thermo Fisher +0.7%; Pfizer −0.7%; the basket is −0.9% over the month."
+ ],
+ "now|health|2026-12-08": [
+  "The headlines we have include Investor's Business Daily on what the blue wave means for healthcare (2 Dec), short-interest and Strong Buy lists (Seeking Alpha, 2–3 Dec) and biotech as a growth refuge as AI falters (Yahoo Finance, 3 Dec); none names a single cause.",
+  "Thermo Fisher +5.5%, UnitedHealth +3.8%, Eli Lilly +3.4% and Abbott +2.7%; the basket is −0.9% over the month."
  ]
 }
