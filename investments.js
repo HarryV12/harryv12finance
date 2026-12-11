@@ -2,10 +2,25 @@
    Written from official announcements and news reports (sources on each). Share counts and prices are as announced;
    today's values and moves are worked out on the page from the daily closes. "status" says whether a deal is final. */
 window.CTC_INVEST = {
-  updated: "2026-12-04",
+  updated: "2026-12-11",
   // Holdings behind the headline: a news story, the listed companies it could move, and who in government holds them.
   // Holdings and returns are worked out on the page from the filings; only the story itself is written here.
   stories: [
+    {
+      id: "nvidia-probes", date: "2026-12-09",
+      title: "Nvidia's filing discloses investigations by the SEC and the Justice Department",
+      news: "Nvidia filed its delayed quarterly report on 9 December. It disclosed that the SEC, the Department of Justice and multiple state authorities are investigating the company, and that the Justice and Commerce Departments are also examining \"matters related to Megaspeed\", CNBC reports. Nvidia's shares rose more than 2% after the filing, then closed down more than 5% on 10 December in a broad sell-off of AI stocks.",
+      angle: "The filing names the agencies but, as CNBC reports it, gives no outcome, so any effect on Nvidia would depend on what the investigations find.",
+      tickers: ["NVDA"],
+      committees: [
+        { tk: "NVDA", m: "F000110", role: "Financial Services Committee", why: "Oversees the SEC, one of the agencies investigating Nvidia", short: "oversees the SEC" },
+        { tk: "NVDA", m: "B001319", role: "Banking, Housing, and Urban Affairs Committee", why: "Oversees the SEC, and held the 3 December hearing on Nvidia chips reaching China", short: "oversees the SEC" },
+        { tk: "NVDA", m: "M001157", role: "Foreign Affairs Committee", why: "Oversees export controls, which the Commerce Department's Megaspeed probe touches", short: "export controls" }
+      ],
+      sources: [
+        { name: "CNBC, 10 Dec 2026: Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low", url: "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html" }
+      ]
+    },
     {
       id: "nvidia-china-hearing", date: "2026-12-03",
       title: "Nvidia's CEO faces a Senate hearing over chips reaching China",
