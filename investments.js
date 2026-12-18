@@ -2,10 +2,26 @@
    Written from official announcements and news reports (sources on each). Share counts and prices are as announced;
    today's values and moves are worked out on the page from the daily closes. "status" says whether a deal is final. */
 window.CTC_INVEST = {
-  updated: "2026-12-11",
+  updated: "2026-12-18",
   // Holdings behind the headline: a news story, the listed companies it could move, and who in government holds them.
   // Holdings and returns are worked out on the page from the filings; only the story itself is written here.
   stories: [
+    {
+      id: "lutnick-entity-list", date: "2026-12-18",
+      title: "Commerce blacklists 47 more companies after the Lutnick hearing on Nvidia chips",
+      news: "Commerce Secretary Howard Lutnick testified for a little over three hours before the Senate Banking Committee on 17 December about Nvidia chips diverted to China. Chairman Tim Scott said he would call Nvidia general counsel Tim Teter and the head of the Bureau of Industry and Security, Jeffrey Kessler, to testify, and threatened subpoenas. On 18 December Commerce added 47 companies, including Megaspeed's Indonesia operation, to its Entity List, citing \"the significant risk of these entities being or becoming involved in the diversion of advanced computing commodities\", CNBC reports. Nvidia rose more than 11% on the day of the hearing, against just under 4% for the Nasdaq Composite.",
+      angle: "Entity List additions require licences for exports to the listed firms, so they can narrow the routes by which Nvidia chips reach China; the reports do not say what effect that would have on Nvidia's sales.",
+      tickers: ["NVDA"],
+      committees: [
+        { tk: "NVDA", m: "B001319", role: "Banking, Housing, and Urban Affairs Committee", why: "Sits on the committee that held the 17 December hearing with Lutnick", short: "held the hearing" },
+        { tk: "NVDA", m: "M001157", role: "Foreign Affairs Committee", why: "Oversees export controls, which the Entity List enforces", short: "export controls" },
+        { tk: "NVDA", m: "K000389", role: "Select Committee on the CCP", why: "Its remit is US competition with China, which includes chip access", short: "China select panel" }
+      ],
+      sources: [
+        { name: "CNBC, 17 Dec 2026: 'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel", url: "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html" },
+        { name: "CNBC, 18 Dec 2026: Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing", url: "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html" }
+      ]
+    },
     {
       id: "nvidia-probes", date: "2026-12-09",
       title: "Nvidia's filing discloses investigations by the SEC and the Justice Department",

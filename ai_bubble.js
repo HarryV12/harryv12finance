@@ -2,9 +2,15 @@
    prices (one-year share moves, company values). To update: add a dated line to the top of `updates`, change the
    facts below (each has its own date and source), and set `updated`. See UPDATING.md. */
 window.CTC_AIB = {
-  updated: "2026-12-11",
+  updated: "2026-12-18",
   // newest first; shown as "What's new"
   updates: [
+    { date: "2026-12-18", text: "Anthropic is set to join the Nasdaq-100 after the close on 18 Dec, CNBC reports. JPMorgan estimates $18.7B of inflows from ETF investors, and the stock is up 68% since its 19 Nov IPO and 13% this week. CoreWeave, which fell 40% in the fourth quarter, is being removed from the index; General Motors, Kimberly-Clark and Hilton are being added.", src: "cnbc_ndx1218" },
+    { date: "2026-12-17", text: "AI shares rebounded: the Nasdaq rose 4.14%, the S&P 500 3.19% and the Dow 2.21%, CNBC reports. Nvidia and AMD each rose more than 11%, and Anthropic gained 4% for a fifth straight day.", src: "cnbc_live1217" },
+    { date: "2026-12-16", text: "Federal Reserve Governor Michelle Bowman warned that if AI returns disappoint, \"we could see a large correction in equity valuations,\" CNBC reports. Nvidia fell to a 52-week low of just above $118 during the day before closing higher, and Michael Burry wrote on Substack that he had bought far out-of-the-money Nvidia LEAP calls.", src: "cnbc_live1216" },
+    { date: "2026-12-15", text: "Anthropic's first lock-up expired, freeing early investors to sell up to 303M shares; the stock still gained nearly 5% that day, CNBC reports. About 1B more shares come out of lock-up between early January and early February 2027. Separately, the Dow fell 786.04 points (1.62%) as Nvidia dropped more than 3% to a new 52-week low of $119.76, and Oracle rose 9.9% the day after its results.", src: "cnbc_cramer1216", src2: "cnbc_live1215" },
+    { date: "2026-12-14", text: "Oracle reported fiscal second-quarter revenue of $22.1B (up 38%) and cloud revenue of $14.3B (up 80%), but remaining performance obligations fell to $638B from $664B, below the $691.83B consensus, and free cash flow was negative $24.4B, CNBC reports. Debt is approaching $135B. CFO Hilary Maxson said: \"I think it's a good time to be fully funded as a company in this space.\"", src: "cnbc_oracle1214", src2: "cnbc_oracle1215" },
+    { date: "2026-12-14", text: "Nvidia fell 3.1% to close at $123.62, its lowest close since May 2025, erasing all gains since Jensen Huang's return as CEO was announced, CNBC reports. Bank of America's Vivek Arya cut his price target to $180 from $280, and Evercore's Mark Lipacis cut his 2028 revenue estimate by 12% to $815B, citing \"neocloud risk.\" The Nasdaq fell 1.18% and the S&P 500 1.15%.", src: "cnbc_live1214", src2: "cnbc_live1215" },
     { date: "2026-12-11", text: "Neocloud stocks fell for a second day while other tech rose, CNBC reports: CoreWeave dropped more than 5%, Nebius 6% and Iren 10%. Broadcom rose more than 7% after saying fourth-quarter AI chip sales rose 245% from a year earlier to $22.3B, above the $21.3B analysts expected (StreetAccount). Anthropic's shares rose 4%.", src: "cnbc_live1211", src2: "cnbc_movers1211" },
     { date: "2026-12-10", text: "AI shares fell after Nvidia-backed Nscale paused construction of a West Virginia data centre campus linked to Anthropic while it seeks funding, CNBC reports; the site is central to Nscale's $45B Anthropic contract. The Dow fell 3.13%, the S&P 500 2.91% and the Nasdaq 3.03%; Nvidia closed down more than 5% near its 2026 low, CoreWeave fell 6% and Nebius nearly 10%. Anthropic rose 3.5% in the morning session. Steve Sosnick of Interactive Brokers said: \"The Nscale news is bad for people who are basing their investment thesis on a continued AI buildout.\"", src: "cnbc_live1210", src2: "cnbc_cw_options1210" },
     { date: "2026-12-10", text: "Elon Musk, asked on X whether a debt crisis was coming for AI, replied \"Already here.\" He wrote that \"there is little hope for those companies who are neither investment grade nor have other major sources of income.\" Separately, CNBC says CoreWeave is down 70% from its May high; it announced a $9.5B funding package earlier this week, including $3B of equity bought by Jane Street and a $4.3B delayed draw term loan.", src: "cnbc_live1210", src2: "cnbc_cw_options1210" },
@@ -34,9 +40,9 @@ window.CTC_AIB = {
   ],
   // what people who matter are saying; keep 3, newest first
   voices: [
+    { who: "Michelle Bowman, Federal Reserve Governor, on AI returns", date: "2026-12-16", said: "we could see a large correction in equity valuations", src: "cnbc_live1216" },
     { who: "Elon Musk, on whether an AI debt crisis is coming", date: "2026-12-10", said: "Already here.", src: "cnbc_live1210" },
-    { who: "Venu Krishna, Barclays head of US equity strategy", date: "2026-11-25", said: "We just feel that this is panic right now.", src: "cnbc_selloff1125" },
-    { who: "Bond markets, on CoreWeave", date: "2026-10-15", said: "Its default swaps priced a better-than-even chance of default within five years.", paraphrase: true, src: "benzinga_cds" }
+    { who: "Venu Krishna, Barclays head of US equity strategy", date: "2026-11-25", said: "We just feel that this is panic right now.", src: "cnbc_selloff1125" }
   ],
   // CoreWeave: the AI company whose debt markets are most worried about
   coreweave: {
@@ -52,6 +58,7 @@ window.CTC_AIB = {
   // costs going up, prices going down
   squeeze: {
     up: [
+      { text: "Oracle's debt is approaching <b>$135B</b> and its free cash flow was <b>negative $24.4B</b> in the quarter to November", src: "cnbc_oracle1214" },
       { text: "Big Tech's AI building budgets: about <b>$695B</b> in 2026, heading for <b>$870B</b> in 2027, more of it borrowed", src: "business_standard_wood" },
       { text: "Broadcom's CEO: <b>capital</b> may become AI's biggest constraint, more than chips or power", src: "cnbc_tan" },
       { text: "Five AI bond deals worth <b>$67B</b> since 29 Oct; Goldman Sachs expects about <b>$440B</b> of hyperscaler debt next year", src: "cnbc_cw1106" }
@@ -72,7 +79,7 @@ window.CTC_AIB = {
   chipmakers: [["Nvidia", "NVDA"], ["Broadcom", "AVGO"], ["Micron", "MU"], ["AMD", "AMD"]],
   // the private AI labs, placed among the biggest US-listed companies (whose values are live)
   labs: [
-    { name: "Anthropic", value: 1.8e12, label: "~$1.8T", status: "Listed on Nasdaq as \"ANT\" on 19 Nov: priced at $83 (above the $70–$78 range), closed day one at $97.17 (about $1.8T fully diluted, the value shown; last private round $965B); closed below $83 on 24 Nov, then up 8% to $121.04 on 3 Dec (CNBC); joins the Nasdaq-100 on 21 Dec", asOf: "2026-12-03", src: "cnbc_ant_rise1203", src2: "cnbc_ant_live" },
+    { name: "Anthropic", value: 1.8e12, label: "~$1.8T", status: "Listed on Nasdaq as \"ANT\" on 19 Nov: priced at $83 (above the $70–$78 range), closed day one at $97.17 (about $1.8T fully diluted, the value shown; last private round $965B); closed below $83 on 24 Nov, then up 8% to $121.04 on 3 Dec; up 68% since listing by 18 Dec and joining the Nasdaq-100 on 21 Dec (CNBC)", asOf: "2026-12-18", src: "cnbc_ndx1218", src2: "cnbc_ant_live" },
     { name: "OpenAI", value: 1.25e12, label: "~$1.25T", status: "raised $15B at $1.25T, sources told CNBC (12 Nov); earlier target up to $30B; confidential IPO filing in June 2026 and a 2027 debut eyed (CNBC, 3 Dec)", asOf: "2026-11-12", src: "cnbc_openai15", src2: "cnbc_openai_public" }
   ],
   // what decides it next; edit as events happen
@@ -83,10 +90,19 @@ window.CTC_AIB = {
     { kind: "", title: "Back above $83 (3 Dec)", text: "ANT closed up 8% at $121.04 on 3 Dec, above its $111.50 debut open, CNBC reports." },
     { kind: "bad", title: "OpenAI revenue miss (4 Dec)", text: "The WSJ reported OpenAI's November annualized revenue of about $50B was nearly 20% below its internal fourth-quarter target; CoreWeave fell 12.23% and the Nasdaq 2.37%, per CNBC." },
     { kind: "bad", title: "Nscale pause (10 Dec)", text: "Nscale paused construction of a West Virginia data centre linked to Anthropic while it seeks funding; the Nasdaq fell 3.03% and CoreWeave 6%, CNBC reports." },
-    { kind: "", title: "Nasdaq-100 entry (21 Dec)", text: "Anthropic joins the index before the open on 21 Dec under Fast Entry; CNBC says index funds could add fresh buying." }
+    { kind: "", title: "First lock-up expiry (15 Dec)", text: "Up to 303M Anthropic shares became eligible for sale on 15 Dec and the stock still gained nearly 5%; about 1B more shares come out of lock-up between early January and early February 2027, CNBC reports." },
+    { kind: "", title: "Nasdaq-100 entry (21 Dec)", text: "Anthropic joins the index before the open on 21 Dec under Fast Entry; JPMorgan estimates $18.7B of ETF inflows, CNBC reports. CoreWeave is being removed from the index." }
   ],
-  watch: ["Anthropic's share price after its Nasdaq-100 entry on 21 Dec", "CoreWeave's bond yields and default swaps", "OpenAI's revenue against its targets and its fundraise value", "AI model price cuts", "Big Tech's 2027 spending plans at January results"],
+  watch: ["Anthropic's share price after its Nasdaq-100 entry on 21 Dec and its next lock-up expiries in January", "CoreWeave's bond yields and default swaps", "OpenAI's revenue against its targets and its fundraise value", "AI model price cuts", "Big Tech's 2027 spending plans at January results"],
   sources: {
+    cnbc_ndx1218: { name: "CNBC, 18 Dec 2026: Anthropic is set to join the Nasdaq-100. The shares should be in demand next week", url: "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html" },
+    cnbc_live1217: { name: "CNBC, 17 Dec 2026: Stock market today, live updates", url: "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html" },
+    cnbc_live1216: { name: "CNBC, 16 Dec 2026: Stock market today, live updates", url: "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html" },
+    cnbc_live1215: { name: "CNBC, 15 Dec 2026: Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates", url: "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html" },
+    cnbc_live1214: { name: "CNBC, 14 Dec 2026: Stock market news for Dec. 14, 2026", url: "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html" },
+    cnbc_cramer1216: { name: "CNBC, 16 Dec 2026: Jim Cramer says he's eyeing Anthropic, but wouldn't pull the trigger just yet", url: "https://www.cnbc.com/2026/12/16/jim-cramer-says-hes-eyeing-anthropic-but-wouldnt-pull-the-trigger-just-yet.html" },
+    cnbc_oracle1214: { name: "CNBC, 14 Dec 2026: Oracle beats on earnings and guidance as cloud revenue jumps 80%", url: "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html" },
+    cnbc_oracle1215: { name: "CNBC, 15 Dec 2026: Oracle pops 10% as analysts applaud earnings momentum", url: "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html" },
     cnbc_live1211: { name: "CNBC, 11 Dec 2026: Stock market today, live updates", url: "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html" },
     cnbc_movers1211: { name: "CNBC, 11 Dec 2026: Stocks making the biggest moves Friday: Broadcom, United Airlines, CoreWeave, Principal Financial & more", url: "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html" },
     cnbc_live1210: { name: "CNBC, 10 Dec 2026: Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low", url: "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html" },
